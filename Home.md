@@ -9,6 +9,7 @@ This is meant as a simpe utility to launch multiple external apps from mRemoteNG
 ## sample connection
 ![Sample Connection Screenshot](https://github.com/2sysel2/DevEnvLauncherForMRemoteNG/blob/master/sampleMRemoteConfig/sample_connection.png)
 
+## JSON Configuration Sample
 `[
   {
     "Name": "sampleConfig1",
