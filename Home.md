@@ -8,3 +8,32 @@ This is meant as a simpe utility to launch multiple external apps from mRemoteNG
 ![Sample External Tool screenshot](https://github.com/2sysel2/DevEnvLauncherForMRemoteNG/blob/master/sampleMRemoteConfig/sample_external_tool.png)
 ## sample connection
 ![Sample Connection Screenshot](https://github.com/2sysel2/DevEnvLauncherForMRemoteNG/blob/master/sampleMRemoteConfig/sample_connection.png)
+
+`[
+  {
+    "Name": "sampleConfig1",
+    "Configurations": [
+      {
+        "Path": "C:\\path\\to\\executable1",
+        "Arguments": "params"
+      },
+      {
+        "Path": "C:\\path\\to\\executable2",
+        "Arguments": "params"
+      }
+    ]
+  },
+  {
+    "Name": "sampleConfig2",
+    "Configurations": [
+      {
+        "Path": "C:\\path\\to\\executable3",
+        "Arguments": "params"
+      },
+      {
+        "Path": "C:\\path\\to\\executable4",
+        "Arguments": "params"
+      }
+    ]
+  }
+]`
